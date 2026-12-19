@@ -1,0 +1,28 @@
+== Experiment 1: regresie polinomială (grad 3) ==
+coeficienți adevărați : [ 0.5 -1.   0.   2. ]
+coeficienți estimați  : [ 0.4748 -1.078  -0.0116  2.1058]
+||A^T r||_inf = 4.00e-15   (ortogonalitate reziduu)
+R^2 = 0.8827
+
+== Experiment 2: stabilitate numerică ==
+grad    cond(A)   ec.normale         QR        SVD
+   2   2.25e+01     3.31e-14   2.57e-15   6.54e-16
+   3   1.21e+02     6.59e-13   6.78e-15   1.69e-15
+   4   6.65e+02     5.49e-12   5.71e-14   3.10e-14
+   5   3.69e+03     3.97e-10   2.60e-14   2.91e-14
+   6   2.07e+04     5.71e-09   3.56e-13   3.75e-13
+   7   1.16e+05     1.78e-07   4.13e-12   3.38e-13
+   8   6.56e+05     5.16e-06   1.81e-11   4.55e-12
+   9   3.72e+06     3.30e-05   2.42e-10   1.70e-10
+  10   2.12e+07     9.87e-04   6.01e-10   6.93e-10
+  11   1.21e+08     2.47e-01   5.05e-10   2.21e-10
+  12   6.90e+08     2.09e+00   9.56e-09   1.29e-08
+  13   3.95e+09     1.11e+01   7.04e-08   6.04e-08
+
+== Experiment 3: regresie multiplă ==
+ ecuații normale: ||x - beta|| = 0.0502, R^2 = 0.9835
+              QR: ||x - beta|| = 0.0502, R^2 = 0.9835
+             SVD: ||x - beta|| = 0.0502, R^2 = 0.9835
+diferență max față de numpy.linalg.lstsq (QR): 2.44e-15
+
+Graficele au fost salvate în: /home/claude/regresie-liniara/results
